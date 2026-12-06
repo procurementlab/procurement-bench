@@ -1,0 +1,10 @@
+rank,model,maker,model_id,family,share_tasks_fully_right,share_criteria_right,cost_per_task_usd,criteria_right_PL-Tender-01,criteria_right_PL-Tender-02,criteria_right_PL-Tender-03,criteria_right_PL-Tender-04
+1,Claude Opus 5.5,Anthropic,claude-opus-5-5,Tenders,0.75,0.9926,0.3307,1,1,1,0.9524
+2,Claude Sonnet 5.5,Anthropic,claude-sonnet-5-5,Tenders,0.25,0.9706,0.1799,0.9808,1,0.9474,0.9048
+3,Gemini 4 Hydrogen,Google,gemini-4-hydrogen,Tenders,0.25,0.9706,0.1657,0.9808,0.9773,0.8947,1
+4,Claude Fable 5.2,Anthropic,claude-fable-5-2,Tenders,0.25,0.9706,0.716,1,0.9773,0.9474,0.9048
+5,GPT-6.2 Sol,OpenAI,gpt-6.2-sol,Tenders,0.25,0.9338,0.0636,0.9423,1,0.8947,0.8095
+6,Mistral Large 4,Mistral AI,mistral-large-4-0,Tenders,0.25,0.9265,0.0518,1,0.8636,0.9474,0.8571
+7,Claude Haiku 5.5,Anthropic,claude-haiku-5-5,Tenders,0.25,0.9044,0.0141,0.8462,1,0.8421,0.9048
+8,GPT-6 Luna,OpenAI,gpt-6-luna,Tenders,0,0.875,0.0054,0.8462,0.9773,0.8947,0.7143
+9,Gemini 3.8 Flash,Google,gemini-3.8-flash,Tenders,0,0.8162,0.0426,0.9808,0.6364,0.8421,0.7619

@@ -1,0 +1,1172 @@
+{
+  "name": "Procurement Bench V1",
+  "description": "AI models on real procurement work: twelve long buyer tasks in three families (contract management, negotiation, tenders), graded criterion by criterion by an AI judge reviewed by a human. A task counts as fully right only if every criterion is met.",
+  "publisher": "Procurement Lab",
+  "url": "https://procurementlab.org/en/procurement-benchmark/",
+  "methodology": "https://procurementlab.org/en/methodology/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Procurement Lab, Procurement Bench V1, https://procurementlab.org/en/procurement-benchmark/ (CC BY 4.0)",
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model": "Claude Opus 5.5",
+      "maker": "Anthropic",
+      "model_id": "claude-opus-5-5",
+      "release_month": "2026-09",
+      "tasks_fully_right": 4,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.3333,
+      "share_criteria_right": 0.9595,
+      "cost_per_task_usd": 0.8765,
+      "time_per_task_seconds": 241
+    },
+    {
+      "rank": 2,
+      "model": "Claude Sonnet 5.5",
+      "maker": "Anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "release_month": "2026-09",
+      "tasks_fully_right": 2.33,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.1944,
+      "share_criteria_right": 0.9595,
+      "cost_per_task_usd": 0.5841,
+      "time_per_task_seconds": 270
+    },
+    {
+      "rank": 3,
+      "model": "GPT-6.2 Sol",
+      "maker": "OpenAI",
+      "model_id": "gpt-6.2-sol",
+      "release_month": "2026-11",
+      "tasks_fully_right": 2,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.1667,
+      "share_criteria_right": 0.9464,
+      "cost_per_task_usd": 0.175,
+      "time_per_task_seconds": 104
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Hydrogen",
+      "maker": "Google",
+      "model_id": "gemini-4-hydrogen",
+      "release_month": "2026-11",
+      "tasks_fully_right": 2,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.1667,
+      "share_criteria_right": 0.9392,
+      "cost_per_task_usd": 0.3275,
+      "time_per_task_seconds": 135
+    },
+    {
+      "rank": 5,
+      "model": "Mistral Large 4",
+      "maker": "Mistral AI",
+      "model_id": "mistral-large-4-0",
+      "release_month": "2026-10",
+      "tasks_fully_right": 2,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.1667,
+      "share_criteria_right": 0.9011,
+      "cost_per_task_usd": 0.082,
+      "time_per_task_seconds": 234
+    },
+    {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "maker": "Anthropic",
+      "model_id": "claude-fable-5-2",
+      "release_month": "2026-11",
+      "tasks_fully_right": 1,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.0833,
+      "share_criteria_right": 0.9499,
+      "cost_per_task_usd": 1.8005,
+      "time_per_task_seconds": 259
+    },
+    {
+      "rank": 7,
+      "model": "Claude Haiku 5.5",
+      "maker": "Anthropic",
+      "model_id": "claude-haiku-5-5",
+      "release_month": "2026-10",
+      "tasks_fully_right": 1,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.0833,
+      "share_criteria_right": 0.9166,
+      "cost_per_task_usd": 0.0334,
+      "time_per_task_seconds": 233
+    },
+    {
+      "rank": 8,
+      "model": "Gemini 3.8 Flash",
+      "maker": "Google",
+      "model_id": "gemini-3.8-flash",
+      "release_month": "2026-09",
+      "tasks_fully_right": 1,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0.0833,
+      "share_criteria_right": 0.8319,
+      "cost_per_task_usd": 0.0896,
+      "time_per_task_seconds": 130
+    },
+    {
+      "rank": 9,
+      "model": "GPT-6 Luna",
+      "maker": "OpenAI",
+      "model_id": "gpt-6-luna",
+      "release_month": "2026-09",
+      "tasks_fully_right": 0,
+      "tasks_total": 12,
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.8689,
+      "cost_per_task_usd": 0.0112,
+      "time_per_task_seconds": 98
+    }
+  ],
+  "families": [
+    {
+      "key": "1",
+      "name": "Contract management"
+    },
+    {
+      "key": "2",
+      "name": "Negotiation"
+    },
+    {
+      "key": "3",
+      "name": "Tenders"
+    }
+  ],
+  "results_by_family": [
+    {
+      "model": "Claude Opus 5.5",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9443
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9703
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.75,
+      "share_criteria_right": 0.9926
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0.0833,
+      "share_criteria_right": 0.9422
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9873
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9706
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9465
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9534
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9338
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9315
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9364
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9706
+    },
+    {
+      "model": "Mistral Large 4",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.8865
+    },
+    {
+      "model": "Mistral Large 4",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9153
+    },
+    {
+      "model": "Mistral Large 4",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9265
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.94
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9576
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9706
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9058
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.9449
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.9044
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.8266
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0.25,
+      "share_criteria_right": 0.8517
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.8162
+    },
+    {
+      "model": "GPT-6 Luna",
+      "family": "Contract management",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.8373
+    },
+    {
+      "model": "GPT-6 Luna",
+      "family": "Negotiation",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.928
+    },
+    {
+      "model": "GPT-6 Luna",
+      "family": "Tenders",
+      "share_tasks_fully_right": 0,
+      "share_criteria_right": 0.875
+    }
+  ],
+  "results_by_task": [
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9429
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9643
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9783
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.963
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9535
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9688
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9524
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0.3333,
+      "share_criteria_right": 0.9587
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9643
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9565
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9907
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9767
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9688
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9808
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9474
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9048
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.981
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9107
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.78
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9348
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.963
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8837
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9375
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9423
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8947
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8095
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9524
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9821
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.74
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9348
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9444
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.907
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8438
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9808
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9773
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8947
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8952
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8571
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.84
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.913
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9167
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.7907
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9375
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8636
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9474
+    },
+    {
+      "model": "Mistral Large 4",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8571
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9683
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9643
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.7
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9783
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9537
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9811
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9535
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9375
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9773
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9474
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9048
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9238
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.9643
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.72
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.913
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9722
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9434
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9535
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8438
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8462
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8421
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9048
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8635
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8929
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.54
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8043
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.787
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 1,
+      "share_criteria_right": 1
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8605
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8125
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9808
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.6364
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8421
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.7619
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Contract-01",
+      "task": "Contract review before renewal",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8794
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Contract-02",
+      "task": "Contract analysis",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.8393
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Contract-03",
+      "task": "Supplier exit",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.66
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Contract-04",
+      "task": "Contract financial control",
+      "family": "Contract management",
+      "fully_right": 0,
+      "share_criteria_right": 0.7391
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Negotiation-01",
+      "task": "Draft contract review",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.8981
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Negotiation-02",
+      "task": "Counter-proposal",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9811
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Negotiation-03",
+      "task": "Negotiation follow-up",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.907
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Negotiation-04",
+      "task": "Invoice audit",
+      "family": "Negotiation",
+      "fully_right": 0,
+      "share_criteria_right": 0.9688
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Tender-01",
+      "task": "Bid evaluation",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8462
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Tender-02",
+      "task": "Bid price comparison",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.9773
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Tender-03",
+      "task": "Clarification questions",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.8947
+    },
+    {
+      "model": "GPT-6 Luna",
+      "task_code": "PL-Tender-04",
+      "task": "Contract award",
+      "family": "Tenders",
+      "fully_right": 0,
+      "share_criteria_right": 0.7143
+    }
+  ]
+}

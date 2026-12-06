@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+type: dataset
+title: "Procurement Bench V1: AI models on real procurement work"
+authors:
+  - name: "Procurement Lab"
+    website: "https://procurementlab.org/en/"
+date-released: 2026-12-06
+version: "1"
+license: CC-BY-4.0
+url: "https://procurementlab.org/en/procurement-benchmark/"
+repository-code: "https://github.com/procurementlab/procurement-bench"
+keywords:
+  - procurement
+  - AI benchmark
+  - LLM evaluation
+  - contract management
+  - negotiation
+  - tenders
+  - RFP

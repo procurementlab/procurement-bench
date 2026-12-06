@@ -1,0 +1,109 @@
+model,task_code,task,family,fully_right,share_criteria_right
+Claude Opus 5.5,PL-Contract-01,Contract review before renewal,Contract management,0,0.9429
+Claude Opus 5.5,PL-Contract-02,Contract analysis,Contract management,0,0.9643
+Claude Opus 5.5,PL-Contract-03,Supplier exit,Contract management,0,0.9
+Claude Opus 5.5,PL-Contract-04,Contract financial control,Contract management,0,0.9783
+Claude Opus 5.5,PL-Negotiation-01,Draft contract review,Negotiation,0,0.963
+Claude Opus 5.5,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+Claude Opus 5.5,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.9535
+Claude Opus 5.5,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9688
+Claude Opus 5.5,PL-Tender-01,Bid evaluation,Tenders,1,1
+Claude Opus 5.5,PL-Tender-02,Bid price comparison,Tenders,1,1
+Claude Opus 5.5,PL-Tender-03,Clarification questions,Tenders,1,1
+Claude Opus 5.5,PL-Tender-04,Contract award,Tenders,0,0.9524
+Claude Sonnet 5.5,PL-Contract-01,Contract review before renewal,Contract management,0.3333,0.9587
+Claude Sonnet 5.5,PL-Contract-02,Contract analysis,Contract management,0,0.9643
+Claude Sonnet 5.5,PL-Contract-03,Supplier exit,Contract management,0,0.8
+Claude Sonnet 5.5,PL-Contract-04,Contract financial control,Contract management,0,0.9565
+Claude Sonnet 5.5,PL-Negotiation-01,Draft contract review,Negotiation,0,0.9907
+Claude Sonnet 5.5,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+Claude Sonnet 5.5,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.9767
+Claude Sonnet 5.5,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9688
+Claude Sonnet 5.5,PL-Tender-01,Bid evaluation,Tenders,0,0.9808
+Claude Sonnet 5.5,PL-Tender-02,Bid price comparison,Tenders,1,1
+Claude Sonnet 5.5,PL-Tender-03,Clarification questions,Tenders,0,0.9474
+Claude Sonnet 5.5,PL-Tender-04,Contract award,Tenders,0,0.9048
+GPT-6.2 Sol,PL-Contract-01,Contract review before renewal,Contract management,0,0.981
+GPT-6.2 Sol,PL-Contract-02,Contract analysis,Contract management,0,0.9107
+GPT-6.2 Sol,PL-Contract-03,Supplier exit,Contract management,0,0.78
+GPT-6.2 Sol,PL-Contract-04,Contract financial control,Contract management,0,0.9348
+GPT-6.2 Sol,PL-Negotiation-01,Draft contract review,Negotiation,0,0.963
+GPT-6.2 Sol,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+GPT-6.2 Sol,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.8837
+GPT-6.2 Sol,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9375
+GPT-6.2 Sol,PL-Tender-01,Bid evaluation,Tenders,0,0.9423
+GPT-6.2 Sol,PL-Tender-02,Bid price comparison,Tenders,1,1
+GPT-6.2 Sol,PL-Tender-03,Clarification questions,Tenders,0,0.8947
+GPT-6.2 Sol,PL-Tender-04,Contract award,Tenders,0,0.8095
+Gemini 4 Hydrogen,PL-Contract-01,Contract review before renewal,Contract management,0,0.9524
+Gemini 4 Hydrogen,PL-Contract-02,Contract analysis,Contract management,0,0.9821
+Gemini 4 Hydrogen,PL-Contract-03,Supplier exit,Contract management,0,0.74
+Gemini 4 Hydrogen,PL-Contract-04,Contract financial control,Contract management,0,0.9348
+Gemini 4 Hydrogen,PL-Negotiation-01,Draft contract review,Negotiation,0,0.9444
+Gemini 4 Hydrogen,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+Gemini 4 Hydrogen,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.907
+Gemini 4 Hydrogen,PL-Negotiation-04,Invoice audit,Negotiation,0,0.8438
+Gemini 4 Hydrogen,PL-Tender-01,Bid evaluation,Tenders,0,0.9808
+Gemini 4 Hydrogen,PL-Tender-02,Bid price comparison,Tenders,0,0.9773
+Gemini 4 Hydrogen,PL-Tender-03,Clarification questions,Tenders,0,0.8947
+Gemini 4 Hydrogen,PL-Tender-04,Contract award,Tenders,1,1
+Mistral Large 4,PL-Contract-01,Contract review before renewal,Contract management,0,0.8952
+Mistral Large 4,PL-Contract-02,Contract analysis,Contract management,0,0.8571
+Mistral Large 4,PL-Contract-03,Supplier exit,Contract management,0,0.84
+Mistral Large 4,PL-Contract-04,Contract financial control,Contract management,0,0.913
+Mistral Large 4,PL-Negotiation-01,Draft contract review,Negotiation,0,0.9167
+Mistral Large 4,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+Mistral Large 4,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.7907
+Mistral Large 4,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9375
+Mistral Large 4,PL-Tender-01,Bid evaluation,Tenders,1,1
+Mistral Large 4,PL-Tender-02,Bid price comparison,Tenders,0,0.8636
+Mistral Large 4,PL-Tender-03,Clarification questions,Tenders,0,0.9474
+Mistral Large 4,PL-Tender-04,Contract award,Tenders,0,0.8571
+Claude Fable 5.2,PL-Contract-01,Contract review before renewal,Contract management,0,0.9683
+Claude Fable 5.2,PL-Contract-02,Contract analysis,Contract management,0,0.9643
+Claude Fable 5.2,PL-Contract-03,Supplier exit,Contract management,0,0.7
+Claude Fable 5.2,PL-Contract-04,Contract financial control,Contract management,0,0.9783
+Claude Fable 5.2,PL-Negotiation-01,Draft contract review,Negotiation,0,0.9537
+Claude Fable 5.2,PL-Negotiation-02,Counter-proposal,Negotiation,0,0.9811
+Claude Fable 5.2,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.9535
+Claude Fable 5.2,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9375
+Claude Fable 5.2,PL-Tender-01,Bid evaluation,Tenders,1,1
+Claude Fable 5.2,PL-Tender-02,Bid price comparison,Tenders,0,0.9773
+Claude Fable 5.2,PL-Tender-03,Clarification questions,Tenders,0,0.9474
+Claude Fable 5.2,PL-Tender-04,Contract award,Tenders,0,0.9048
+Claude Haiku 5.5,PL-Contract-01,Contract review before renewal,Contract management,0,0.9238
+Claude Haiku 5.5,PL-Contract-02,Contract analysis,Contract management,0,0.9643
+Claude Haiku 5.5,PL-Contract-03,Supplier exit,Contract management,0,0.72
+Claude Haiku 5.5,PL-Contract-04,Contract financial control,Contract management,0,0.913
+Claude Haiku 5.5,PL-Negotiation-01,Draft contract review,Negotiation,0,0.9722
+Claude Haiku 5.5,PL-Negotiation-02,Counter-proposal,Negotiation,0,0.9434
+Claude Haiku 5.5,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.9535
+Claude Haiku 5.5,PL-Negotiation-04,Invoice audit,Negotiation,0,0.8438
+Claude Haiku 5.5,PL-Tender-01,Bid evaluation,Tenders,0,0.8462
+Claude Haiku 5.5,PL-Tender-02,Bid price comparison,Tenders,1,1
+Claude Haiku 5.5,PL-Tender-03,Clarification questions,Tenders,0,0.8421
+Claude Haiku 5.5,PL-Tender-04,Contract award,Tenders,0,0.9048
+Gemini 3.8 Flash,PL-Contract-01,Contract review before renewal,Contract management,0,0.8635
+Gemini 3.8 Flash,PL-Contract-02,Contract analysis,Contract management,0,0.8929
+Gemini 3.8 Flash,PL-Contract-03,Supplier exit,Contract management,0,0.54
+Gemini 3.8 Flash,PL-Contract-04,Contract financial control,Contract management,0,0.8043
+Gemini 3.8 Flash,PL-Negotiation-01,Draft contract review,Negotiation,0,0.787
+Gemini 3.8 Flash,PL-Negotiation-02,Counter-proposal,Negotiation,1,1
+Gemini 3.8 Flash,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.8605
+Gemini 3.8 Flash,PL-Negotiation-04,Invoice audit,Negotiation,0,0.8125
+Gemini 3.8 Flash,PL-Tender-01,Bid evaluation,Tenders,0,0.9808
+Gemini 3.8 Flash,PL-Tender-02,Bid price comparison,Tenders,0,0.6364
+Gemini 3.8 Flash,PL-Tender-03,Clarification questions,Tenders,0,0.8421
+Gemini 3.8 Flash,PL-Tender-04,Contract award,Tenders,0,0.7619
+GPT-6 Luna,PL-Contract-01,Contract review before renewal,Contract management,0,0.8794
+GPT-6 Luna,PL-Contract-02,Contract analysis,Contract management,0,0.8393
+GPT-6 Luna,PL-Contract-03,Supplier exit,Contract management,0,0.66
+GPT-6 Luna,PL-Contract-04,Contract financial control,Contract management,0,0.7391
+GPT-6 Luna,PL-Negotiation-01,Draft contract review,Negotiation,0,0.8981
+GPT-6 Luna,PL-Negotiation-02,Counter-proposal,Negotiation,0,0.9811
+GPT-6 Luna,PL-Negotiation-03,Negotiation follow-up,Negotiation,0,0.907
+GPT-6 Luna,PL-Negotiation-04,Invoice audit,Negotiation,0,0.9688
+GPT-6 Luna,PL-Tender-01,Bid evaluation,Tenders,0,0.8462
+GPT-6 Luna,PL-Tender-02,Bid price comparison,Tenders,0,0.9773
+GPT-6 Luna,PL-Tender-03,Clarification questions,Tenders,0,0.8947
+GPT-6 Luna,PL-Tender-04,Contract award,Tenders,0,0.7143
