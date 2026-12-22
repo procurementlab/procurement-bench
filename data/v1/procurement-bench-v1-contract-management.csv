@@ -1,10 +1,16 @@
 rank,model,maker,model_id,family,share_tasks_fully_right,share_criteria_right,cost_per_task_usd,criteria_right_PL-Contract-01,criteria_right_PL-Contract-02,criteria_right_PL-Contract-03,criteria_right_PL-Contract-04
-1,Claude Sonnet 5.5,Anthropic,claude-sonnet-5-5,Contract management,0.0833,0.9422,0.6713,0.9587,0.9643,0.8,0.9565
-2,GPT-6.2 Sol,OpenAI,gpt-6.2-sol,Contract management,0,0.9465,0.2207,0.981,0.9107,0.78,0.9348
-3,Claude Opus 5.5,Anthropic,claude-opus-5-5,Contract management,0,0.9443,0.9766,0.9429,0.9643,0.9,0.9783
-4,Claude Fable 5.2,Anthropic,claude-fable-5-2,Contract management,0,0.94,1.9827,0.9683,0.9643,0.7,0.9783
-5,Gemini 4 Hydrogen,Google,gemini-4-hydrogen,Contract management,0,0.9315,0.3383,0.9524,0.9821,0.74,0.9348
-6,Claude Haiku 5.5,Anthropic,claude-haiku-5-5,Contract management,0,0.9058,0.0404,0.9238,0.9643,0.72,0.913
-7,Mistral Large 4,Mistral AI,mistral-large-4-0,Contract management,0,0.8865,0.0956,0.8952,0.8571,0.84,0.913
-8,GPT-6 Luna,OpenAI,gpt-6-luna,Contract management,0,0.8373,0.0147,0.8794,0.8393,0.66,0.7391
-9,Gemini 3.8 Flash,Google,gemini-3.8-flash,Contract management,0,0.8266,0.1178,0.8635,0.8929,0.54,0.8043
+1,Gemini Helium,Google,gemini-helium,Contract management,0.25,0.9422,0.3743,0.9397,1,0.86,0.9783
+2,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,Contract management,0,0.9743,1.4098,0.9778,0.9821,0.94,0.9783
+3,GPT-6.2 Sol,OpenAI,gpt-6.2-sol,Contract management,0,0.9465,0.2207,0.981,0.9107,0.78,0.9348
+4,Claude Opus 5.5,Anthropic,claude-opus-5-5,Contract management,0,0.9443,0.9766,0.9429,0.9643,0.9,0.9783
+5,Mistral 5 Flash,Mistral AI,mistral-5-flash,Contract management,0,0.9443,0.0348,0.9714,0.9464,0.8,0.913
+6,Claude Sonnet 5.5,Anthropic,claude-sonnet-5-5,Contract management,0,0.9422,0.6713,0.9587,0.9643,0.8,0.9565
+7,Claude Opus 5.6,Anthropic,claude-opus-5-6,Contract management,0,0.94,0.874,0.9619,0.9464,0.76,0.9783
+8,Claude Fable 5.2,Anthropic,claude-fable-5-2,Contract management,0,0.94,1.9827,0.9683,0.9643,0.7,0.9783
+9,Claude Sonnet 5.6,Anthropic,claude-sonnet-5-6,Contract management,0,0.9379,0.4465,0.981,0.8929,0.74,0.913
+10,Gemini 4 Hydrogen,Google,gemini-4-hydrogen,Contract management,0,0.9315,0.3383,0.9524,0.9821,0.74,0.9348
+11,Mistral 5 Nano,Mistral AI,mistral-5-nano,Contract management,0,0.9315,0.0173,0.9524,0.9643,0.8,0.8913
+12,Claude Haiku 5.5,Anthropic,claude-haiku-5-5,Contract management,0,0.9058,0.0404,0.9238,0.9643,0.72,0.913
+13,Mistral Large 4,Mistral AI,mistral-large-4-0,Contract management,0,0.8865,0.0956,0.8952,0.8571,0.84,0.913
+14,GPT-6 Luna,OpenAI,gpt-6-luna,Contract management,0,0.8373,0.0147,0.8794,0.8393,0.66,0.7391
+15,Gemini 3.8 Flash,Google,gemini-3.8-flash,Contract management,0,0.8266,0.1178,0.8635,0.8929,0.54,0.8043
